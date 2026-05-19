@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Screenshot Browser</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="toolbar">
+    <div class="nav-buttons">
+      <button id="btn-back" title="戻る">◀</button>
+      <button id="btn-forward" title="進む">▶</button>
+      <button id="btn-reload" title="更新">↻</button>
+    </div>
+    <div class="url-bar">
+      <input type="text" id="url-input" value="https://www.google.com" placeholder="URLを入力するか検索してください">
+    </div>
+    <div class="action-buttons">
+      <button id="btn-screenshot" title="スクリーンショットを撮影">📷 撮影</button>
+    </div>
+  </div>
+  <div class="browser-container">
+    <webview id="webview" src="https://www.google.com" allowpopups></webview>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
