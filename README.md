@@ -17,7 +17,7 @@ Node.js がインストールされている環境で、以下のコマンドを
 
 ```powershell
 # 開発フォルダに移動
-cd d:\自分の開発研究\ブラウザ開発
+cd C:\path\to\clean-shot-browser
 
 # パッケージのインストール
 npm install
@@ -28,7 +28,7 @@ npm install
 
 ```powershell
 # 開発フォルダに移動
-cd d:\自分の開発研究\ブラウザ開発
+cd C:\path\to\clean-shot-browser
 
 # アプリケーションの起動
 npm start
